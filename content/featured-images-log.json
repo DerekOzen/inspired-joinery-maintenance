@@ -1,0 +1,225 @@
+[
+ {
+  "id": "run-mxwmedlg",
+  "at": "2026-12-21T01:52:47.537Z",
+  "author": "joshua",
+  "changes": [
+   {
+    "id": "pg-2",
+    "title": "About Us | Inspired Joinery & Maintenance",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/about-joinery-workshop.webp",
+     "alt": "Joinery workshop with workbenches, timber boards and cabinet carcasses"
+    }
+   },
+   {
+    "id": "pg-4",
+    "title": "Joinery Gallery | Inspired Joinery & Maintenance",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/gallery-charcoal-kitchen-open-shelving.webp",
+     "alt": "Charcoal kitchen with oak open shelving"
+    }
+   },
+   {
+    "id": "pg-5",
+    "title": "Bespoke Joinery Services Sydney | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/bespoke-joinery-sydney-cabinet-detail.webp",
+     "alt": "Close-up of bespoke cabinetry with handleless doors built by Inspired Joinery in Sydney"
+    }
+   },
+   {
+    "id": "pg-7",
+    "title": "Bathroom Renovations Central Coast | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/bathroom-renovations-central-coast-hero.webp",
+     "alt": "Coastal bathroom with a white wall-hung vanity and timber top"
+    }
+   },
+   {
+    "id": "pg-8",
+    "title": "Bathroom Renovations Sydney | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/bathroom-renovations-sydney-hero.webp",
+     "alt": "Renovated Sydney bathroom with a floating oak vanity and recessed mirrored cabinet"
+    }
+   },
+   {
+    "id": "pg-9",
+    "title": "Custom Wall Panels Central Coast | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/custom-wall-panels-central-coast-hero.webp",
+     "alt": "Coastal living room with white VJ wall panelling and a built-in media unit"
+    }
+   },
+   {
+    "id": "pg-10",
+    "title": "Custom Wall Panels Sydney | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/custom-wall-panels-sydney-hero.webp",
+     "alt": "Bedroom with a full-height panelled bedhead wall and LED lighting"
+    }
+   },
+   {
+    "id": "pg-11",
+    "title": "Decking Central Coast | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/decking-central-coast-hero.webp",
+     "alt": "Hardwood deck on a Central Coast home overlooking bushland and water"
+    }
+   },
+   {
+    "id": "pg-12",
+    "title": "Decking Sydney | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/decking-sydney-hero.webp",
+     "alt": "Elevated hardwood deck with a slatted timber pergola at a Sydney home"
+    }
+   },
+   {
+    "id": "pg-13",
+    "title": "Joinery Sydney | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/joinery-sydney-hero.webp",
+     "alt": "Home office with a custom built-in desk and floor-to-ceiling shelving"
+    }
+   },
+   {
+    "id": "pg-14",
+    "title": "Kitchen Renovations Central Coast | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/kitchen-renovations-central-coast-hero.webp",
+     "alt": "Bright coastal kitchen with white shaker cabinetry and a light oak island"
+    }
+   },
+   {
+    "id": "pg-15",
+    "title": "Kitchen Renovations Sydney | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/kitchen-renovations-sydney-hero.webp",
+     "alt": "Renovated Sydney kitchen with white and oak custom cabinetry and a stone island"
+    }
+   },
+   {
+    "id": "pg-16",
+    "title": "Laundry Renovations Central Coast | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/laundry-renovations-central-coast-hero.webp",
+     "alt": "Bright coastal laundry with white cabinetry and a timber benchtop"
+    }
+   },
+   {
+    "id": "pg-17",
+    "title": "Laundry Renovations Sydney | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/laundry-renovations-sydney-hero.webp",
+     "alt": "Renovated laundry with a long stone bench, overhead cabinets and a tall broom cupboard"
+    }
+   },
+   {
+    "id": "pg-18",
+    "title": "Shop Fitters Central Coast | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/shop-fitters-central-coast-hero.webp",
+     "alt": "Boutique retail fit-out with timber display shelving and a fluted oak service counter"
+    }
+   },
+   {
+    "id": "pg-19",
+    "title": "Shop Fitters Sydney | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/shop-fitters-sydney-hero.webp",
+     "alt": "Retail store fit-out with oak display shelving and a charcoal service counter"
+    }
+   },
+   {
+    "id": "pg-20",
+    "title": "Wardrobes Central Coast | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/wardrobes-central-coast-hero.webp",
+     "alt": "Coastal bedroom with full-height white built-in wardrobes"
+    }
+   },
+   {
+    "id": "pg-21",
+    "title": "Wardrobes Sydney | Inspired Joinery",
+    "before": {
+     "src": "",
+     "alt": ""
+    },
+    "after": {
+     "src": "/uploads/wardrobes-sydney-hero.webp",
+     "alt": "Bedroom with a full wall of floor-to-ceiling custom built-in wardrobes"
+    }
+   }
+  ]
+ }
+]

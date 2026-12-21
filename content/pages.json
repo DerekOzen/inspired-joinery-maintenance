@@ -30,7 +30,9 @@
     "createdAt": "2026-12-21T00:55:31.410Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T01:00:04.781Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/about-joinery-workshop.webp",
+    "featuredImageAlt": "Joinery workshop with workbenches, timber boards and cabinet carcasses"
   },
   {
     "id": "pg-3",
@@ -62,7 +64,9 @@
     "createdAt": "2026-12-21T00:55:31.410Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T01:00:04.781Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/gallery-charcoal-kitchen-open-shelving.webp",
+    "featuredImageAlt": "Charcoal kitchen with oak open shelving"
   },
   {
     "id": "pg-5",
@@ -79,7 +83,9 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:59:14.646Z",
     "updatedBy": "derek",
-    "isHome": true
+    "isHome": true,
+    "featuredImage": "/uploads/bespoke-joinery-sydney-cabinet-detail.webp",
+    "featuredImageAlt": "Close-up of bespoke cabinetry with handleless doors built by Inspired Joinery in Sydney"
   },
   {
     "id": "pg-6",
@@ -112,7 +118,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/bathroom-renovations-central-coast-hero.webp",
+    "featuredImageAlt": "Coastal bathroom with a white wall-hung vanity and timber top"
   },
   {
     "id": "pg-8",
@@ -128,7 +136,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/bathroom-renovations-sydney-hero.webp",
+    "featuredImageAlt": "Renovated Sydney bathroom with a floating oak vanity and recessed mirrored cabinet"
   },
   {
     "id": "pg-9",
@@ -144,7 +154,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/custom-wall-panels-central-coast-hero.webp",
+    "featuredImageAlt": "Coastal living room with white VJ wall panelling and a built-in media unit"
   },
   {
     "id": "pg-10",
@@ -160,7 +172,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/custom-wall-panels-sydney-hero.webp",
+    "featuredImageAlt": "Bedroom with a full-height panelled bedhead wall and LED lighting"
   },
   {
     "id": "pg-11",
@@ -176,7 +190,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/decking-central-coast-hero.webp",
+    "featuredImageAlt": "Hardwood deck on a Central Coast home overlooking bushland and water"
   },
   {
     "id": "pg-12",
@@ -192,7 +208,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/decking-sydney-hero.webp",
+    "featuredImageAlt": "Elevated hardwood deck with a slatted timber pergola at a Sydney home"
   },
   {
     "id": "pg-13",
@@ -208,7 +226,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/joinery-sydney-hero.webp",
+    "featuredImageAlt": "Home office with a custom built-in desk and floor-to-ceiling shelving"
   },
   {
     "id": "pg-14",
@@ -224,7 +244,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/kitchen-renovations-central-coast-hero.webp",
+    "featuredImageAlt": "Bright coastal kitchen with white shaker cabinetry and a light oak island"
   },
   {
     "id": "pg-15",
@@ -240,7 +262,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/kitchen-renovations-sydney-hero.webp",
+    "featuredImageAlt": "Renovated Sydney kitchen with white and oak custom cabinetry and a stone island"
   },
   {
     "id": "pg-16",
@@ -256,7 +280,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/laundry-renovations-central-coast-hero.webp",
+    "featuredImageAlt": "Bright coastal laundry with white cabinetry and a timber benchtop"
   },
   {
     "id": "pg-17",
@@ -272,7 +298,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/laundry-renovations-sydney-hero.webp",
+    "featuredImageAlt": "Renovated laundry with a long stone bench, overhead cabinets and a tall broom cupboard"
   },
   {
     "id": "pg-18",
@@ -288,7 +316,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/shop-fitters-central-coast-hero.webp",
+    "featuredImageAlt": "Boutique retail fit-out with timber display shelving and a fluted oak service counter"
   },
   {
     "id": "pg-19",
@@ -304,7 +334,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/shop-fitters-sydney-hero.webp",
+    "featuredImageAlt": "Retail store fit-out with oak display shelving and a charcoal service counter"
   },
   {
     "id": "pg-20",
@@ -320,7 +352,9 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/wardrobes-central-coast-hero.webp",
+    "featuredImageAlt": "Coastal bedroom with full-height white built-in wardrobes"
   },
   {
     "id": "pg-21",
@@ -336,6 +370,8 @@
     "createdAt": "2026-12-21T00:55:47.345Z",
     "createdBy": "derek",
     "updatedAt": "2026-12-21T00:57:40.199Z",
-    "updatedBy": "derek"
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/wardrobes-sydney-hero.webp",
+    "featuredImageAlt": "Bedroom with a full wall of floor-to-ceiling custom built-in wardrobes"
   }
 ]
