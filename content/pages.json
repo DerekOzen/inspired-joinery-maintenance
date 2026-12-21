@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "pg-1",
+    "path": "/header",
+    "type": "page",
+    "title": "Header",
+    "seoTitle": "Bespoke Joinery Services Sydney | Inspired Joinery",
+    "seoDescription": "Bespoke joinery services in Sydney: custom kitchens, wardrobes, vanities, laundries, wall panels, decking and shop fitting. Visit our Guildford showroom.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "updatedAt": "2026-12-21T00:00:50.729Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-12-21T00:00:50.729Z",
+    "createdBy": "derek"
+  }
+]
